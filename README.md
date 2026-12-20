@@ -34,7 +34,7 @@ React와 Spring Boot로 웹 서비스를 만들고, React Native로 앱을 개�
 
 | 대회 | 프로젝트 | 수상 |
 | --- | --- | --- |
-| Oracle TELOS Challenge 2026 | [빈틈](https://github.com/Oracle-TELOS-Challenge-2026/Frontend) · 뷰티숍 빈자리 예약 | **최우수상** |
+| Oracle TELOS Challenge 2026 | [빈틈](https://github.com/Oracle-TELOS-Challenge-2026/Frontend) · 뷰티숍 빈자리 예약 | **우수상 (3등)** |
 | 제3회 청룡톤 | [핑계랩](https://github.com/Bluedragon3rd/Frontend) · 상황별 핑계 만들기 | **최우수상 (2등)** |
 
 ## 동아리 활동
